@@ -1,0 +1,8 @@
+langchain
+langgraph
+langchain_ollama
+langgraph-checkpoint-postgres
+
+fastapi
+python-dotenv
+pydantic-settings
